@@ -6,7 +6,7 @@ Este proyecto es una aplicación interactiva en **Python + Tkinter +
 Matplotlib** que permite visualizar la **monodromía** de las raíces del
 polinomio:
 
-\[ x\^5 - x + a = 0 \]
+$$x^5 - x + a = 0$$
 
 cuando el parámetro complejo (a) recorre una curva cerrada en el plano.
 
@@ -40,7 +40,7 @@ La interfaz incluye:
 
 El programa estudia cómo cambian las raíces de:
 
-\[ x\^5 - x + a = 0 \]
+$$x^5 - x + a = 0$$
 
 al mover (a) en el plano complejo, analizando su **monodromía**, es
 decir, las permutaciones inducidas en las raíces cuando el parámetro
